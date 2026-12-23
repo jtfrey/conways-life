@@ -49,6 +49,6 @@ UNIVERSE@0x128008000 [ncells=4100, nlive=633, npopmax=1057, gen=7537, x=(-1709,1
         :
 ```
 
-The population peaked at 1057 `live` cells, and produced the correct stable population of 633.  The program allocated space for 4100 cells, over 4x the population maximum:  this reflects the activation of multiple new `dead` cells for each `live` cell as the simulation proceeds, with the ratio `ncells/npopmax` indicative of the overall disperse nature of the system:  a ratio near 1 is highly dense while a ratio closer to 8 is widely dispersed.
+The population peaked at 1057 `live` cells, and produced the correct stable population of 633.  The program allocated space for 4100 cells, nearly 4x the population maximum:  this reflects the activation of multiple new `dead` cells for each `live` cell as the simulation proceeds, with the ratio `ncells/npopmax` indicative of the overall disperse nature of the system:  a ratio near 1 is highly dense while a ratio closer to 8 is widely dispersed.
 
 Acorn works well with small font sizes and very tall terminal windows to track the full breadth of evolution.
